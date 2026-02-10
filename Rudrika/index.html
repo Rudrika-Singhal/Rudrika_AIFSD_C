@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Submission</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { margin: 0; background: #f4f6fb; }
+
+    header {
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: white;
+      padding: 20px 40px;
+    }
+
+    header h1 { margin: 0; font-size: 26px; }
+    header p { margin-top: 6px; opacity: 0.9; }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .card h2 {
+      margin-bottom: 20px;
+      font-size: 22px;
+      color: #1f2937;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    label {
+      font-size: 14px;
+      color: #374151;
+      font-weight: 600;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #6366f1;
+      box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+    }
+
+    textarea { resize: none; height: 120px; }
+
+    .file-box {
+      border: 2px dashed #c7d2fe;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      background: #eef2ff;
+      cursor: pointer;
+    }
+
+    .file-box input { display: none; }
+
+    .actions {
+      margin-top: 30px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 15px;
+    }
+
+    button {
+      padding: 12px 22px;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .btn-secondary {
+      background: #e5e7eb;
+      color: #374151;
+    }
+
+    .btn-primary {
+      background: #4f46e5;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Project Submission Portal</h1>
+    <p>Submit your project details for evaluation</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>Project Information</h2>
+
+      <div class="grid">
+        <div>
+          <label>Project Title</label>
+          <input type="text" placeholder="Enter project title" />
+        </div>
+        <div>
+          <label>Team Name</label>
+          <input type="text" placeholder="Enter team name" />
+        </div>
+        <div>
+          <label>Technology Used</label>
+          <select>
+            <option>Web Development</option>
+            <option>AI / ML</option>
+            <option>Mobile App</option>
+            <option>Blockchain</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label>GitHub / Drive Link</label>
+          <input type="url" placeholder="https://..." />
+        </div>
+      </div>
+
+      <div style="margin-top:20px">
+        <label>Project Description</label>
+        <textarea placeholder="Briefly describe your project..."></textarea>
+      </div>
+
+      <div style="margin-top:20px">
+        <label>Upload Project Files</label>
+        <label class="file-box">
+          <input type="file" />
+          Click to upload or drag files here
+        </label>
+      </div>
+
+      <div class="actions">
+        <button class="btn-secondary">Reset</button>
+        <button class="btn-primary">Submit Project</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Project Submission System
+  </footer>
+
+</body>
+</html>
